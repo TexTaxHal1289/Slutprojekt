@@ -1,0 +1,113 @@
+.wam-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 1.5rem auto;
+    width: fit-content;
+}
+
+.hole {
+    width: 100px;
+    height: 100px;
+    background: #1a3a5c;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid #004B93;
+    transition: 0.15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+
+.hole.active {
+    background: #E32636;
+    border-color: white;
+    transform: scale(1.1);
+}
+
+.hole.active {
+    background: #004B93;
+    border-color: white;
+    transform: scale(1.1);
+    background-image: url('Images/Pepsilogo.png');
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+.hole.active::after {
+    content: '';
+}
+.hole.hit {
+    background: #a3d977;
+    border-color: #3B6D11;
+}
+
+.wam-stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    color: #B5D4F4;
+}
+
+.wam-container {
+    text-align: center;
+    padding: 2rem;
+}
+
+.wam-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    animation: bounce 1s infinite alternate;
+}
+
+
+.wam-container {
+    background: #0d1b2e;
+    border: 1px solid #1a3a5c;
+    border-radius: 20px;
+    padding: 2.5rem;
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.wam-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 2rem;
+}
+
+.wam-top h1 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 1.8rem;
+    color: #004B93;
+    margin-bottom: 4px;
+}
+
+.wam-top p {
+    color: #B5D4F4;
+    font-size: 14px;
+}
+
+
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-10px); }
+}
+
+
+@media (max-width: 768px) {
+    .nav-bar { flex-direction: column; gap: 10px; }
+    .hero { flex-direction: column; text-align: center; }
+    .hero-text h1 { font-size: 40px; }
+    .products { flex-direction: column; align-items: center; }
+}

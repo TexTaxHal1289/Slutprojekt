@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support</title>
+    <link rel="stylesheet" href="Support.css">
+</head>
+<body>
+
+    <div class="logo-bar">
+        <img src="Images/Pepsilogo.png" alt="Logo" class="logo" id="logo">
+    </div>
+
+    <div class="support-wrapper">
+
+        <h1>Support</h1>
+        <p class="intro">Beskriv ditt problem så återkommer vi så snart som möjligt.</p>
+
+        <div class="support-form" id="support-form">
+            <div class="field">
+                <label>Namn</label>
+                <input type="text" id="support-name" placeholder="Ditt namn" />
+            </div>
+            <div class="field">
+                <label>E-post</label>
+                <input type="email" id="support-email" placeholder="namn@mail.com" />
+            </div>
+            <div class="field">
+                <label>Ämne</label>
+                <select id="support-subject">
+                    <option value="">Välj ett ämne...</option>
+                    <option value="poang">Problem med poäng</option>
+                    <option value="konto">Problem med konto</option>
+                    <option value="spel">Problem med spel</option>
+                    <option value="annat">Annat</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Beskriv ditt problem</label>
+                <textarea id="support-message" placeholder="Skriv ditt meddelande här..." rows="5"></textarea>
+            </div>
+            <button class="btn-send" id="btn-send">SKICKA</button>
+        </div>
+
+        
+        <div id="support-confirm" class="hidden">
+            <div class="confirm-box">
+                <div class="confirm-icon">✅</div>
+                <h2>Meddelande skickat!</h2>
+                <p>Vi återkommer till dig inom 24 timmar.</p>
+                <button class="btn-send" id="btn-new">Skicka ett till</button>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="Support.js"></script>
+</body>
+</html>

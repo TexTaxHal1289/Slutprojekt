@@ -1,0 +1,239 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0a1628;
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+/* --- LOGO --- */
+.logo-bar {
+    background: #001b3d;
+    padding: 14px 30px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+/* --- WRAPPER --- */
+.support-wrapper {
+    max-width: 500px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.support-wrapper h1 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 2rem;
+    color: white;
+    border-left: 4px solid #E32636;
+    padding-left: 12px;
+    margin-bottom: 0.5rem;
+}
+
+.intro {
+    color: #B5D4F4;
+    font-size: 14px;
+    margin-bottom: 2rem;
+    padding-left: 16px;
+}
+
+/* --- KONTAKTKORT --- */
+.support-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #0d1b2e;
+    border: 1px solid #1a3a5c;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    transition: 0.15s;
+}
+
+.support-card:hover {
+    border-color: #004B93;
+}
+
+.icon {
+    font-size: 1.8rem;
+}
+
+.support-card h2 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 0.95rem;
+    color: #004B93;
+    margin-bottom: 3px;
+}
+
+.support-card a {
+    color: #E32636;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.support-card a:hover {
+    text-decoration: underline;
+}
+
+/* --- FAQ --- */
+.faq {
+    margin-top: 2rem;
+}
+
+.faq h2 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 1.2rem;
+    color: white;
+    border-left: 4px solid #E32636;
+    padding-left: 12px;
+    margin-bottom: 1rem;
+}
+
+.faq-item {
+    background: #0d1b2e;
+    border: 1px solid #1a3a5c;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+    transition: 0.15s;
+}
+
+.faq-item:hover {
+    border-color: #004B93;
+}
+
+.faq-item h3 {
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 0.9rem;
+    color: #004B93;
+    margin-bottom: 0.4rem;
+}
+
+.faq-item p {
+    color: #B5D4F4;
+    font-size: 13px;
+    line-height: 1.5;
+}
+/* --- FORMULÄR --- */
+.field {
+    margin-bottom: 1rem;
+}
+
+.field label {
+    display: block;
+    font-size: 12px;
+    color: #7a9bbf;
+    margin-bottom: 4px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #1a3a5c;
+    background: #0a1628;
+    color: white;
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    outline: none;
+    transition: 0.2s;
+    resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: #004B93;
+}
+
+.field select option {
+    background: #0d1b2e;
+}
+
+.btn-send {
+    width: 100%;
+    padding: 12px;
+    background: #004B93;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Black Han Sans', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    
+}
+
+.btn-send:hover { background: #185FA5; transform: scale(1.01); }
+.btn-send:active { transform: scale(0.98); }
+
+.confirm-box {
+    background: #1c3150;
+    border: 1px solid #1a3a5c;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.confirm-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.confirm-box h2 {
+    font-family: 'Black Han Sans', sans-serif;
+    color: #004B93;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.confirm-box p {
+    color: #B5D4F4;
+    font-size: 14px;
+    margin-bottom: 1.5rem;
+}
+
+/* --- TOAST --- */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #004B93;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 99;
+}
+
+.toast.show { opacity: 1; }
+
+.hidden { display: none; }
+
+@media (max-width: 768px) {
+    .support-section { flex-direction: column; align-items: center; }
+    .support-card { width: 100%; }
+}

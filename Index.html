@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pepsi Store</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    
+    <nav class="nav-bar">
+        <img src="Images/Pepsilogo.png" alt="Logo" class="logo" id="logo">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="Support.html">Contact</a></li>
+            <li><a href="Minigame.html" id="earn-points-link">Earn Points</a></li>
+             <li><a href="cart.html">Kundkorg</a></li>
+        </ul>
+        <button class="Create-account" id="Create-account">Create Account</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>PEPSI LAND</h1>
+            <p>Earn points and win exciting prizes!</p>
+        </div>
+        <img src="Images/Pepsimax.png" alt="Pepsi" class="hero-img">
+    </section>
+
+    <!-- Product exempel -->
+    <section class="products">
+       
+        <h3>priser som just du har möjlighet att tjäna till!</h3>
+        <div class="product">
+            <img src="Images/Pepsimax.png" alt="">
+            <h2>Pepsi Max</h2>
+        </div>
+        <div class="product">
+            <img src="Images/PepsiLime.png" alt="">
+            <h2>Pepsi Lime</h2>
+        </div>
+        <div class="product">
+            <img src="Images/Pepsi20pack.jpg" alt="">
+            <h2>Pepsi Max 20pack</h2>
+        </div>
+        <div class="product">
+            <img src="Images/Pepsilemon.png" alt="">
+            <h2>Pepsi Lemon</h2>
+        </div>
+    </section>
+
+  
+    <div id="login-overlay" class="login-overlay hidden">
+        <div class="login-modal">
+            <button class="modal-close" id="modal-close">✕</button>
+
+            
+            <div class="pepsi-logo-mini">
+                <img src="Images/Pepsilogo.png" alt="Pepsi Logo" class="mini-logo">
+                <span class="modal-title">PEPSI <span>STORE</span></span>
+            </div>
+
+        
+            <h2>Skapa konto</h2>
+
+            <div class="field">
+                <label>Användarnamn</label>
+                <input type="text" id="reg-username" placeholder="ditt namn" />
+            </div>
+            <div class="field">
+                <label>E-post</label>
+                <input type="email" id="reg-email" placeholder="namn@mail.com" />
+            </div>
+            <div class="field">
+                <label>Lösenord</label>
+                <input type="password" id="reg-password" placeholder="••••••" />
+            </div>
+
+            <button class="btn-submit" id="btn-register">SKAPA KONTO</button>
+            <p class="switch-link">Har du redan ett konto? <span id="go-login">Logga in</span></p>
+
+            
+            <div id="login-form" class="hidden">
+                <div class="field">
+                    <label>Användarnamn</label>
+                    <input type="text" id="login-username" placeholder="ditt namn" />
+                </div>
+                <div class="field">
+                    <label>Lösenord</label>
+                    <input type="password" id="login-password" placeholder="••••••" />
+                </div>
+                <button class="btn-submit" id="btn-login">LOGGA IN</button>
+                <p class="switch-link">Inget konto? <span id="go-register">Skapa konto</span></p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="Javascript.js"></script>
+</body>
+</html>

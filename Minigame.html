@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earn Points</title>
+    <link rel="stylesheet" href="Minigame.css">
+    <link rel="stylesheet" href="wam.css">
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <img src="Images/Pepsilogo.png" alt="Logo" class="logo" id="logo">
+        <div class="points-display">
+            ⭐ <span id="total-points">0</span> poäng
+        </div>
+    </nav>
+
+    <div class="page-wrapper">
+
+        <div class="quiz-container">
+
+            
+            <div id="start-screen">
+                <div class="quiz-top">
+                    <img src="Images/Pepsilogo.png" alt="Pepsi" class="quiz-logo">
+                    <div>
+                        <h1>Pepsi Quiz</h1>
+                        <p>Svara rätt och tjäna poäng!</p>
+                        <p class="pts-badge">+50 poäng per rätt svar</p>
+                    </div>
+                </div>
+                <button id="start-quiz-button" class="btn-main">STARTA QUIZ</button>
+            </div>
+
+            <div id="quiz-area" class="hidden">
+                <div class="progress-bar">
+
+
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p id="question-counter" class="counter">Fråga 1 / 5</p>
+                <h2 id="question-text"></h2>
+                <div id="options-grid" class="options-grid"></div>
+                <p id="feedback" class="feedback"></p>
+            </div>
+
+            <!-- visar resultatet av quiz + antalet poäng tjänad -->
+            <div id="quiz-result" class="hidden">
+                <div class="result-icon" id="result-icon">🏆</div>
+                <h2 id="result-title">Quiz klart!</h2>
+                <p class="result-sub">Du fick <strong><span id="correct-count">0</span> av 5</strong> rätt</p>
+                <div class="earned-box">
+                    +<span id="earned-pts">0</span> poäng tillagda!
+                </div>
+                <p class="total-line">Totalt: <strong><span id="total-after">0</span> poäng</strong></p>
+                <button id="restart-quiz" class="btn-main">SPELA IGEN</button>
+                <a href="index.html" class="btn-back">Tillbaka till Pepsi Land</a>
+            </div>
+
+        </div>
+    </div>
+
+<!-- whackamole delen -->
+
+<div class="wam-container">
+    <img src="Images/Pepsilogo.png" alt="Pepsi logga" class="wam-icon">
+    <h1>Whack-a-Pepsi</h1>
+    <p>Klicka på Pepsiikonen så fort du kan!</p>
+    <button id="wam-start" class="btn-main">Whacka-Pepsi</button>
+
+    <div id="wam-area" class="hidden">
+        <div class="wam-stats">
+            <span id="wam-score">Poäng: 0</span>
+            <span id="wam-timer">Tid: 30s</span>
+        </div>
+<!-- anntal hål -->
+
+
+        <div class="wam-grid">
+            <div class="hole" data-index="0"></div>
+            <div class="hole" data-index="1"></div>
+            <div class="hole" data-index="2"></div>
+            <div class="hole" data-index="3"></div>
+            <div class="hole" data-index="4"></div>
+            <div class="hole" data-index="5"></div>
+        </div>
+    </div>
+<!-- visar resultatet av whack-a-mole + antalet poäng tjänad -->
+    <div id="wam-result" class="hidden">
+        <h2>Klart!</h2>
+        <p>Du whackade <strong><span id="wam-final-score">0</span></strong> burkar!</p>
+        <p>+<span id="wam-earned">0</span> Pepsi-poäng tillagda!</p>
+        <button id="wam-restart" class="btn-main">Spela igen</button>
+
+
+        <script src="quiz.js"></script>
+        <script src="wam.js"></script>
+    </div>
+</div>
+</body>
+</html>
