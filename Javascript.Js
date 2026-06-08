@@ -15,7 +15,7 @@ function updateEarnPoints() {
     }
 }
 
-// ---------- KOLLA OM REDAN INLOGGAD ----------
+//  KOLLA OM REDAN INLOGGAD 
 function checkLoginStatus() {
     const loggedIn = localStorage.getItem('pepsi_loggedin');
     const user = JSON.parse(localStorage.getItem('pepsi_user') || '{}');
@@ -66,7 +66,7 @@ overlay.addEventListener('click', function (e) {
     if (e.target === overlay) overlay.classList.add('hidden');
 });
 
-// ---------- VÄXLA REGISTER/LOGIN ----------
+//  VÄXLA REGISTER/LOGIN  
 const loginForm = document.getElementById('login-form');
 const modalTitle = document.querySelector('.login-modal h2');
 
@@ -86,7 +86,7 @@ document.getElementById('go-register').addEventListener('click', function () {
     modalTitle.textContent = 'Skapa konto';
 });
 
-// ---------- TOAST ----------
+// TOAST-MEDDELANDEN
 function showToast(msg, isError = false) {
     const t = document.getElementById('toast');
     t.textContent = msg;
@@ -95,7 +95,7 @@ function showToast(msg, isError = false) {
     setTimeout(() => t.classList.remove('show'), 2800);
 }
 
-// ---------- FELMEDDELANDEN ----------
+// FELEN
 function showError(inputId, msg) {
     const input = document.getElementById(inputId);
     input.style.borderColor = '#E32636';
@@ -179,7 +179,7 @@ document.getElementById('btn-register').addEventListener('click', function () {
     }, 1500);
 });
 
-// ---------- INLOGGNING ----------
+// INLOGGNING Ssektionen
 document.getElementById('btn-login').addEventListener('click', function () {
     const name = document.getElementById('login-username').value.trim();
     const pass = document.getElementById('login-password').value.trim();
